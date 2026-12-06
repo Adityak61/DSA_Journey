@@ -1,20 +1,19 @@
-import java.util.Stack;
+import java.util.ArrayDeque;
+import java.util.Deque;
 
 class MyQueue {
-    private Stack<Integer> input;
-    private Stack<Integer> output;
+    private Deque<Integer> input = new ArrayDeque<>();
+    private Deque<Integer> output = new ArrayDeque<>();
 
-    public MyQueue() {
-        input = new Stack<>();
-        output = new Stack<>();
-    }
     public void push(int x) {
         input.push(x);
     }
+
     public int pop() {
         peek();
         return output.pop();
     }
+
     public int peek() {
         if (output.isEmpty()) {
             while (!input.isEmpty()) {
@@ -23,6 +22,7 @@ class MyQueue {
         }
         return output.peek();
     }
+
     public boolean empty() {
         return input.isEmpty() && output.isEmpty();
     }
