@@ -146,6 +146,7 @@
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/Adityak61/DSA_Journey/tree/main/0020-valid-parentheses/) | Easy |
 | [0225-implement-stack-using-queues](https://github.com/Adityak61/DSA_Journey/tree/main/0225-implement-stack-using-queues/) | Easy |
+| [0232-implement-queue-using-stacks](https://github.com/Adityak61/DSA_Journey/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [1472-design-browser-history](https://github.com/Adityak61/DSA_Journey/tree/main/1472-design-browser-history/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
@@ -155,11 +156,13 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0225-implement-stack-using-queues](https://github.com/Adityak61/DSA_Journey/tree/main/0225-implement-stack-using-queues/) | Easy |
+| [0232-implement-queue-using-stacks](https://github.com/Adityak61/DSA_Journey/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [1472-design-browser-history](https://github.com/Adityak61/DSA_Journey/tree/main/1472-design-browser-history/) | Medium |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0225-implement-stack-using-queues](https://github.com/Adityak61/DSA_Journey/tree/main/0225-implement-stack-using-queues/) | Easy |
+| [0232-implement-queue-using-stacks](https://github.com/Adityak61/DSA_Journey/tree/main/0232-implement-queue-using-stacks/) | Easy |
 ## Doubly-Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
